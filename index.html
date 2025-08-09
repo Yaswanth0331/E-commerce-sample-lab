@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopEasy - Premium</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+ <div class="logo marquee">
+    <div class="marquee-content">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNs6owZO6YkoGkw82UZwhwQK4TQGTb1AxqAw&s" alt="ShopEasy Logo" id="site-logo" alt="ShopEasy Logo" id="site-logo">
+      <span class="brand-name">E-Commerce Website</span>
+    </div>
+  </div>
+  <div class="cart">
+    🛒 Cart: <span id="cart-count">0</span>
+  </div>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact Us</a>
+  </nav>
+  </header>
+
+  <div class="search-bar">
+    <input type="text" id="searchInput" placeholder="Search products...">
+  </div>
+
+  <main>
+    <div class="products" id="product-list">
+      <!-- Products will load dynamically -->
+    </div>
+  </main>
+
+  <div class="cart-popup" id="cart-popup">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <strong>Total: $<span id="cart-total">0.00</span></strong>
+    <br><br>
+    <button id="close-cart" class="close-btn">Close</button>
+  </div>
+
+  <script src="script.js"></script>
+<!-- HOME SECTION -->
+<section id="home">
+  <h1 style="text-align:center; color: var(--secondary-color);">Welcome to ShopEasy Premium</h1>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" style="padding: 40px; background: #1b1b1b; color: white;">
+  <h2 style="color: var(--secondary-color);">About Us</h2>
+  <p>We at ShopEasy Premium offer high-quality, luxury products with finest craftsmanship. Our mission is to bring style, elegance, and exclusivity to our customers.</p>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" style="padding: 40px; background: #111; color: white;">
+  <h2 style="color: var(--secondary-color);">Contact Us</h2>
+  <p>Email: support@shopeasy.com</p>
+  <p>Phone: +1 234 567 890</p>
+</section>
+
+</body>
+</html>
